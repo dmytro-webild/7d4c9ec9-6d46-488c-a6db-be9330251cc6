@@ -62,7 +62,7 @@ export default function LandingPage() {
           handle: "@alex",
           testimonial: "Very professional and polite… A+ service every time.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=1",
           imageAlt: "professional barber shop interior",
         },
         {
@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@mark",
           testimonial: "Always helpful and polite – been going for 20 years.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=1",
           imageAlt: "professional barber shop interior",
         },
         {
@@ -78,7 +78,7 @@ export default function LandingPage() {
           handle: "@sarah",
           testimonial: "Great service and staff, always the best cut in Birmingham.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg?_wi=1",
           imageAlt: "professional barber shop interior",
         },
         {
@@ -86,7 +86,7 @@ export default function LandingPage() {
           handle: "@james",
           testimonial: "Consistent, clean, and always on schedule.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg?_wi=1",
           imageAlt: "professional barber shop interior",
         },
         {
@@ -94,7 +94,7 @@ export default function LandingPage() {
           handle: "@liam",
           testimonial: "The best fade in Birmingham, no question.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg?_wi=1",
           imageAlt: "professional barber shop interior",
         },
       ]}
@@ -108,7 +108,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/coffee-break_1098-14791.jpg",
@@ -139,7 +139,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="20 Years of Tradition"
       description="Located in the heart of Birmingham, we provide reliable, expert grooming services. Our barbers combine tradition with modern techniques to ensure you look your best every time."
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=2"
     />
   </div>
 
@@ -153,36 +153,36 @@ export default function LandingPage() {
           title: "Precision Haircuts",
           description: "Classic and modern styles for all hair types.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg",
+            imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg?_wi=2",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/top-view-male-self-care-setting-still-life_23-2150326541.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=3",
           imageAlt: "haircutting icon outline",
         },
         {
           title: "Beard Trimming",
           description: "Expert shaping and grooming for a perfect beard.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg",
+            imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg?_wi=2",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/man-cutting-his-beard-close-up_23-2148696629.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=3",
           imageAlt: "haircutting icon outline",
         },
         {
           title: "Kids Cuts",
           description: "Patient and friendly service for our younger clients.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg?_wi=2",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/non-binary-children-playing-beauty-salon-game_23-2148779577.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/child-getting-their-hair-washed-salon_23-2150462452.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/child-getting-their-hair-washed-salon_23-2150462452.jpg?_wi=1",
           imageAlt: "haircutting icon outline",
         },
       ]}
@@ -227,7 +227,7 @@ export default function LandingPage() {
             text: "Book Now",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=4",
           imageAlt: "Close up details of hairdresser salon",
         },
         {
@@ -243,7 +243,7 @@ export default function LandingPage() {
             text: "Book Now",
             href: "#contact",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=4",
           imageAlt: "Close up details of hairdresser salon",
         },
       ]}
@@ -310,7 +310,7 @@ export default function LandingPage() {
       title="Frequently Asked Questions"
       description="Got questions about our services or shop location?"
       faqsAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/child-getting-their-hair-washed-salon_23-2150462452.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/child-getting-their-hair-washed-salon_23-2150462452.jpg?_wi=2"
     />
   </div>
 
