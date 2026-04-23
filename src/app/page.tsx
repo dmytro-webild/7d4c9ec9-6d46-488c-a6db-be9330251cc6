@@ -45,7 +45,7 @@ export default function LandingPage() {
       title="Trusted Local Barbers in Birmingham"
       description="Quality haircuts, fair prices, and friendly service. 20+ years of professional grooming expertise."
       testimonials={[
-        { name: "Alex J.", handle: "@alex", testimonial: "Very professional and polite… A+ service every time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=1", imageAlt: "professional barber shop interior" },
+        { name: "Alex J.", handle: "@alex", testimonial: "Very professional and polite. A+ service every time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=1", imageAlt: "professional barber shop interior" },
         { name: "Mark D.", handle: "@mark", testimonial: "Always helpful and polite – been going for 20 years.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=1", imageAlt: "professional barber shop interior" },
         { name: "Sarah P.", handle: "@sarah", testimonial: "Great service and staff, always the best cut in Birmingham.", rating: 5, imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg?_wi=1", imageAlt: "professional barber shop interior" },
         { name: "James B.", handle: "@james", testimonial: "Consistent, clean, and always on schedule.", rating: 5, imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg?_wi=1", imageAlt: "professional barber shop interior" },
@@ -190,4 +190,4 @@ export default function LandingPage() {
       </ReactLenis>
     </ThemeProvider>
   );
-}" 
+}
