@@ -53,7 +53,7 @@ export default function LandingPage() {
       ]}
       buttons={[
         { text: "Call Now", href: "tel:07960129370" },
-        { text: "Book Appointment", href: "#contact" },
+        { text: "Book Your Appointment", href: "#contact" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=2"
       avatars={[
