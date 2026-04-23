@@ -45,17 +45,17 @@ export default function LandingPage() {
       title="Trusted Local Barbers in Birmingham"
       description="Quality haircuts, fair prices, and friendly service. 20+ years of professional grooming expertise."
       testimonials={[
-        { name: "Alex J.", handle: "@alex", testimonial: "Very professional and polite… A+ service every time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg", imageAlt: "professional barber shop interior" },
-        { name: "Mark D.", handle: "@mark", testimonial: "Always helpful and polite – been going for 20 years.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg", imageAlt: "professional barber shop interior" },
-        { name: "Sarah P.", handle: "@sarah", testimonial: "Great service and staff, always the best cut in Birmingham.", rating: 5, imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg", imageAlt: "professional barber shop interior" },
-        { name: "James B.", handle: "@james", testimonial: "Consistent, clean, and always on schedule.", rating: 5, imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg", imageAlt: "professional barber shop interior" },
-        { name: "Liam T.", handle: "@liam", testimonial: "The best fade in Birmingham, no question.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg", imageAlt: "professional barber shop interior" },
+        { name: "Alex J.", handle: "@alex", testimonial: "Very professional and polite… A+ service every time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=1", imageAlt: "professional barber shop interior" },
+        { name: "Mark D.", handle: "@mark", testimonial: "Always helpful and polite – been going for 20 years.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=1", imageAlt: "professional barber shop interior" },
+        { name: "Sarah P.", handle: "@sarah", testimonial: "Great service and staff, always the best cut in Birmingham.", rating: 5, imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg?_wi=1", imageAlt: "professional barber shop interior" },
+        { name: "James B.", handle: "@james", testimonial: "Consistent, clean, and always on schedule.", rating: 5, imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg?_wi=1", imageAlt: "professional barber shop interior" },
+        { name: "Liam T.", handle: "@liam", testimonial: "The best fade in Birmingham, no question.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg?_wi=1", imageAlt: "professional barber shop interior" },
       ]}
       buttons={[
         { text: "Call Now", href: "tel:07960129370" },
         { text: "Book Appointment", href: "#contact" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=2"
       avatars={[
         { src: "http://img.b2bpic.net/free-photo/coffee-break_1098-14791.jpg", alt: "Customer 1" },
         { src: "http://img.b2bpic.net/free-photo/excited-joyful-beautiful-woman-gesturing-with-hand_74855-2753.jpg", alt: "Customer 2" },
@@ -71,7 +71,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="20 Years of Tradition"
       description="Located in the heart of Birmingham, we provide reliable, expert grooming services. Our barbers combine tradition with modern techniques to ensure you look your best every time."
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=2"
     />
   </div>
 
@@ -82,15 +82,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Precision Haircuts",          description: "Classic and modern styles for all hair types.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg" },
+          title: "Precision Haircuts",          description: "Classic and modern styles for all hair types.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-kids-hairdressing-logos_23-2147541577.jpg?_wi=2" },
           phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/top-view-male-self-care-setting-still-life_23-2150326541.jpg" }
         },
         {
-          title: "Beard Trimming",          description: "Expert shaping and grooming for a perfect beard.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg" },
+          title: "Beard Trimming",          description: "Expert shaping and grooming for a perfect beard.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-vector/barber-hand-drawn-icons-set-infographics-mobile-uxui-kit-print-design-include-barber-face-mirror-barber-beauty-chair-haircut-barber-icon-set-vector_1057-11433.jpg?_wi=2" },
           phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/man-cutting-his-beard-close-up_23-2148696629.jpg" }
         },
         {
-          title: "Kids Cuts",          description: "Patient and friendly service for our younger clients.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg" },
+          title: "Kids Cuts",          description: "Patient and friendly service for our younger clients.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/professional-bearded-barber-man-apron-holding-hair-cutting-machine-making-stop-sign-with-open-hand-with-serious-face-standing-purple-wall_141793-48454.jpg?_wi=2" },
           phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/non-binary-children-playing-beauty-salon-game_23-2148779577.jpg" }
         },
       ]}
@@ -107,8 +107,8 @@ export default function LandingPage() {
       useInvertedBackground={true}
       plans={[
         { id: "p1", title: "Adult Haircut", price: "£15", period: "session", features: ["Precision cut", "Style & Finish"], button: { text: "Book Now", href: "#contact" }, imageSrc: "http://img.b2bpic.net/free-photo/close-up-details-hairdresser-salon_23-2149205855.jpg", imageAlt: "Close up details of hairdresser salon" },
-        { id: "p2", title: "Beard Trim", price: "£8", period: "session", features: ["Trimming", "Edging"], button: { text: "Book Now", href: "#contact" }, imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg", imageAlt: "Close up details of hairdresser salon" },
-        { id: "p3", title: "Kids Cut", price: "£10", period: "session", features: ["Gentle approach", "Fast service"], button: { text: "Book Now", href: "#contact" }, imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg", imageAlt: "Close up details of hairdresser salon" },
+        { id: "p2", title: "Beard Trim", price: "£8", period: "session", features: ["Trimming", "Edging"], button: { text: "Book Now", href: "#contact" }, imageSrc: "http://img.b2bpic.net/free-photo/stylish-man-sitting-barbershop_1157-24961.jpg?_wi=3", imageAlt: "Close up details of hairdresser salon" },
+        { id: "p3", title: "Kids Cut", price: "£10", period: "session", features: ["Gentle approach", "Fast service"], button: { text: "Book Now", href: "#contact" }, imageSrc: "http://img.b2bpic.net/free-photo/front-view-barber-shop-concept_23-2148506366.jpg?_wi=3", imageAlt: "Close up details of hairdresser salon" },
       ]}
       title="Fair Pricing"
       description="Transparent pricing for all grooming services."
