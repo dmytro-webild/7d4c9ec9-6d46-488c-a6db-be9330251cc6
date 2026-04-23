@@ -169,7 +169,7 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
-      text="Visit us at 209 Bordesley Green E or call us to book your spot today. Walk-ins are always welcome."
+      text="Visit us at 209 Bordesley Green E, open 7 days a week. Call us to book your spot today. Walk-ins are always welcome."
       buttons={[
         { text: "Call 07960 129370", href: "tel:07960129370" },
         { text: "Book Now", href: "#" },
