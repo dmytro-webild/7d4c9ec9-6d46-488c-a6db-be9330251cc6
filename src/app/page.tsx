@@ -184,7 +184,7 @@ export default function LandingPage() {
         { title: "Quick Links", items: [{ label: "Home", href: "#hero" }, { label: "Services", href: "#features" }, { label: "Contact", href: "#contact" }] },
         { title: "Socials", items: [{ label: "Instagram", href: "https://www.instagram.com/sagheerbarber/" }] },
       ]}
-      copyrightText="© 2025 Sagheer Barbers Shop. All rights reserved."
+      copyrightText="© 2026 Sagheer Barbers Shop. All rights reserved."
     />
   </div>
       </ReactLenis>
