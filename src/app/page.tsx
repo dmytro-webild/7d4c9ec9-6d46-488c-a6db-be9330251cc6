@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactText from '@/components/sections/contact/ContactText';
+import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
@@ -12,6 +12,7 @@ import MetricCardEleven from '@/components/sections/metrics/MetricCardEleven';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
+import { Mail } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -166,14 +167,17 @@ export default function LandingPage() {
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactText
-      useInvertedBackground={true}
-      background={{ variant: "gradient-bars" }}
-      text="Visit us at 209 Bordesley Green E, open 7 days a week (Mon-Sat 9am-7pm, Sun 10am-5pm). Call us to book your spot today. Walk-ins are always welcome."
+      <ContactCTA
+      tag="Get in Touch"
+      tagIcon={Mail}
+      title="Ready for a fresh look?"
+      description="Visit us at 209 Bordesley Green E, Birmingham. Open 7 days a week. We are happy to help you with your grooming needs."
       buttons={[
         { text: "Call 07960 129370", href: "tel:07960129370" },
-        { text: "Book Now", href: "#" },
+        { text: "Book Appointment", href: "#" },
       ]}
+      background={{ variant: "sparkles-gradient" }}
+      useInvertedBackground={false}
     />
   </div>
 
